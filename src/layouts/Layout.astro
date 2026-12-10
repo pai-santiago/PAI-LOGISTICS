@@ -28,6 +28,7 @@ const { title, description, canonical } = Astro.props;
 		<meta property="og:description" content={description ?? 'Prospectum AI'} />
 		{canonical && <meta property="og:url" content={canonical} />}
 		<title>{title}</title>
+		<script is:inline>(function(w,d){var h=null;try{var l=w.localStorage,p=JSON.parse(l.getItem("lv:vp:"+"lv_pub_iq001ccadaxcbk8o12l5d1wu")||"[]"),q=(location.pathname||"/").replace(/\/{2,}/g,"/").replace(/(.)\/+$/,"$1");if(p.indexOf(q)>=0){w.__lvHeld=1;h=d.createElement("style");h.textContent="html{opacity:0!important}";d.head.appendChild(h)}}catch(e){}w.__lvReveal=function(){if(h&&h.parentNode)h.parentNode.removeChild(h);h=null};setTimeout(function(){if(h)w.__lvLate=1;w.__lvReveal()},300);var s=d.createElement("script");s.src="https://lettervisit.com/v.js?k=lv_pub_iq001ccadaxcbk8o12l5d1wu";s.async=true;s.setAttribute("data-key","lv_pub_iq001ccadaxcbk8o12l5d1wu");s.onerror=w.__lvReveal;d.head.appendChild(s)})(window,document)</script>
 	</head>
 	<body>
 		<slot />
